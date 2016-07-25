@@ -45,3 +45,5 @@ int main() {
 ```
 
 For more information, see [this](https://github.com/CelloCorgi/Intro-to-C-on-CAEN-/blob/master/val_vs_ref.pdf) slide deck.
+
+One final note: Arrays (which you'll see next section) are always pass by reference. This will be explained farther when we learn about pointers, but till then, know that arrays are the only thing in C++ for which this is the case. 
