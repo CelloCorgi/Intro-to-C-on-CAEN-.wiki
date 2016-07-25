@@ -24,3 +24,24 @@ int main() {
 
 But what if you actually wanted the changes to the function's variable to be reflected in the original? Then, you might consider passing the variable by reference!
 
+A reference is basically a second name for a variable that lives in a certain place in memory (in some ways, they are similar to pointers, which you will learn about later). Basically, when you pass by reference, the parameter that you pass is just another name for an existing variable rather than a full copy of a variable. This means that any changes to the reference change the original variable. A reference variable is indicated by `&`. Here's an example:
+
+```c++
+//PASS BY REFERENCE EXAMPLE
+void square(int & x) {
+   // this x is a reference to the variable passed to the function
+   //    In this program, x references where z is in memory
+    x = x * x;
+}
+
+int main() {
+    int z = 5;
+    //because z is passed by reference
+    //    any changes to x in square() could modify z
+    square(z);
+    // This will print 25, not25
+    cout << z << endl;
+}
+```
+
+For more information, see [this](https://github.com/CelloCorgi/Intro-to-C-on-CAEN-/blob/master/val_vs_ref.pdf) slide deck.
