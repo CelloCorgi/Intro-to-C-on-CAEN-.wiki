@@ -30,6 +30,27 @@ If you think about the 1D-arrays you've seen so far like a row of boxes that nee
 ```c++
 #include <iostream>
 using namespace std;
+
+int main() {
+    const int BOARD_SIZE = 8;
+    //Declare the board
+    bool gameBoard[BOARD_SIZE][BOARD_SIZE];
+
+    //initialize the board so that the board is empty
+    for (int row = 0; row < BOARD_SIZE; ++row) {
+        for (int col = 0; col < BOARD_SIZE; ++col) {
+            gameBoard[row][col] = false;
+        }
+    }
+
+    //Place a piece in the upper left corner
+    gameBoard[0][0] = true;
+
+    //Place a piece in the lower right corner
+    gameBoard[BOARD_SIZE - 1][BOARD_SIZE - 1] = true;
+
+}
+
 ```
 
 ## Vectors
