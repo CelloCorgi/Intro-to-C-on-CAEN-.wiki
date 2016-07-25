@@ -23,7 +23,7 @@ Note: The size of an array **must** be known at compile time. That means the siz
 
 See [this](https://github.com/CelloCorgi/Intro-to-C-on-CAEN-/blob/master/arrays.pdf) slide deck for more information about arrays
 
-### 2D-Arrays
+#### 2D-Arrays
 
 If you think about the 1D-arrays you've seen so far like a row of boxes that need to be filled, you can think of a 2D-array like a grid. 2D-arrays (and higher dimensional arrays!) are incredibly useful for more complicated data structures. One example where a 2D-array would be useful is in modeling the board in a board game like chess or checkers. Here is some example code using a 2D array:
 
@@ -79,3 +79,5 @@ int main() {
 2D-vectors can be done and are basically a vector of vectors.
 
 For more information about vectors and exampels of how to use them, see the [standard library page](http://www.cplusplus.com/reference/vector/vector/).
+
+## Array and Vector Practice Problems
