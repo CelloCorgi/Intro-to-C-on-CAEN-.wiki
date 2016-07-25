@@ -27,5 +27,28 @@ double USD_to_Euros(double numUSD) {
 
 ```
 
+Here is some code in main that calls the above function:
+
+```c++
+int main() {
+    
+    // Get the function inputs
+    double usersUSD = 0;
+    cout << "Enter the number of USD you would like to convert to Euros:\n";
+    cin >> usersUSD;
+
+    // Here we call the function we wrote above
+    // We save the result of the function in a variable
+    double equivalentEuros = USD_to_Euros(usersUSD);
+
+    cout << "You need " << equivalentEuros << " Euros\n";
+}
+```
+
+Note: Functions can take zero parameters and/or have a return type of `void`. Functions with a return type of void do not return anything. An example would be a function that prints an ascii smiley-face to the console.
+
 Now, in an earlier section you were asked to write a program that converted temperatures in fahrenheit to celsius. Can you modify this program so that the calculation is in a function? What about the program that returned your height in centimeters - can you modify this program to include a function as well?
+
+
+
 
