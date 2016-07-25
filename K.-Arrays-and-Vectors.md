@@ -2,7 +2,7 @@
 
 So far, our variables have really only held one thing each: an `int` variable can only hold one integer value and so on. But sometimes, it is important to group related data in one structure. For example, let's say you're an elementary school teacher and you needed to write a program that stored every student's current grade percentage. So far, you could do that by having a variable for each student, but if you had 50 students, that's 50 variable names. Even worse, if you wanted to print all of the grades you would have to have 50 **cout** statements, something like:
 
-``c++
+```c++
 cout << grade1 << endl;
 cout << grade2 << endl;
 cout << grade3 << endl;
