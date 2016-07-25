@@ -29,7 +29,8 @@ If you think about the 1D-arrays you've seen so far like a row of boxes that nee
 
 ```c++
 #include <iostream>
-using namespace std
+using namespace std;
+```
 
 ## Vectors
 
