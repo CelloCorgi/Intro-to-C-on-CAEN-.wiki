@@ -1,1 +1,1 @@
-Hi
+For more information (as well as some classes based problems) click [here](https://github.com/CelloCorgi/Intro-to-C-on-CAEN-/blob/master/classes.pdf)
