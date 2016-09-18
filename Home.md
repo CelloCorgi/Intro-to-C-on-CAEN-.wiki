@@ -1,1 +1,1 @@
-Welcome to the Intro to C++ on CAEN wiki! This is an introduction to programing C++, meant for students learning on CAEN computers at the University of Michigan, though it may be useful for others too. Links to the tutorials can be found in the bar to the right.
+Welcome to the Intro to C++ on CAEN wiki! This is an introduction to programing C++, meant for students learning on CAEN computers (linux side) at the University of Michigan, though it may be useful for others too. Links to the tutorials can be found in the bar to the right.
