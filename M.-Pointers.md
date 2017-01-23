@@ -47,11 +47,17 @@ To make a null pointer, any of the following statements would work well!
 
 ```c++
 int *ptr = nullptr; //Prefered as of C++ 11
-int *ptr = NULL; //Old version, decended from C
+int *ptr = NULL; //Old version, descended from C
 int *ptr = 0;
 int *ptr = false;
 ```
 
+##Dereferencing Pointers
 
+
+##Casting Pointers
+
+
+##Pointer Practice
 
 
