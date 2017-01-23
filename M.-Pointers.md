@@ -55,8 +55,11 @@ int *ptr = false;
 ##Dereferencing Pointers
 
 
-##Casting Pointers
+##Pointers and Arrays
 
+##Pointer Arithmetic 
+
+##Casting Pointers
 
 ##Pointer Practice
 
