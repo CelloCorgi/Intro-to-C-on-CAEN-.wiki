@@ -20,7 +20,7 @@ In this case, `ptr_var` is a variable that can contain the address of an integer
 
 Declaring a pointer is all well and good, but you also have to be able to initialize pointers to useful values.  Just setting a pointer to some literal value probably isn't enough. For example, let's say you declare a pointer to a double and initialize it to 1000:
 
-c++```
+```c++
 double *foo = 1000;
 ```
 
@@ -28,7 +28,7 @@ You have successfully made foo hold the address 1000. In fact, if you print out 
 
 Instead, it is usually better to initialize a pointer to the address of some existing variable or object.  For example:
 
-c++```
+```c++
 double *foo = 1000;
 ```
 
