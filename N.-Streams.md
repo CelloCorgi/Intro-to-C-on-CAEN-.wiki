@@ -35,6 +35,7 @@ int y = get_int(file);
 A stream can stop transmitting information for several reasons. Two of the more common reasons for a stream to stop working are if the programmer tries to read the wrong type into a variable or the file a stream was reading from ends. Therefore, every stream has four member boolean variables. These four variables indicate if the stream is still transmitting information or if it currently blocked.
 
 The four booleans included with each stream are:
+
 1. **good**: True if and only if the stream is working well and still transmitting information
 2. **bad**: 
 3. **fail**:
