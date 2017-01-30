@@ -26,11 +26,20 @@ or with some other type of stream, such as a file stream (which we will see late
 
 ```c++
 ifstream file;
+...
 int y = get_int(file);
 ```
 
 ##Stream States
 
-##fstream
+A stream can stop transmitting information for several reasons. Two of the more common reasons for a stream to stop working are if the programmer tries to read the wrong type into a variable or the file a stream was reading from ends. Therefore, every stream has four member boolean variables. These four variables indicate if the stream is still transmitting information or if it currently blocked.
 
-##stringstream
+The four booleans included with each stream are:
+1. **good**: True if and only if the stream is working well and still transmitting information
+2. **bad**: 
+3. **fail**:
+4. **eof**:
+
+##\<fstream\>
+
+##\<sstream\
