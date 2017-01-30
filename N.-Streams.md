@@ -4,7 +4,7 @@ In C++, streams as a way to get information in and out of a program. In general,
 
 In general, all of the streams can be used the same way as you use `cin` and `cout`.
 
-##<iostream>
+##\<iostream\>
 
 The **iostream** library contains the headers for two classes: `istream` and `ostream` (which stand for in-stream and out-stream). `cin` is a stream of type `istream` and `cout` is a stream of type `ostream`. As a result, if you are writing a function that may want to use either `cin` or some other in-stream depending on when it was called, you can do this by having a stream type `istream`. Then when you call the function, you can pass the specific stream. For example, the following function:
 
