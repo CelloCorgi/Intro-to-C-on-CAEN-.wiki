@@ -1,1 +1,0 @@
-Here is an example program for playing around with c_strings:

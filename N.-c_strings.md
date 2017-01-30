@@ -1,0 +1,1 @@
+[Here](https://github.com/CelloCorgi/Intro-to-C-on-CAEN-/blob/master/c_strings.cpp) is an example program for playing around with c_strings:
